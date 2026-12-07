@@ -624,6 +624,7 @@ P(C | H) = (8/40) / (15/40)
 
 Answer = 8/15 = 0.5333 (53.33%)
 
+<<<<<<< HEAD
 
 ## Saturday, 28 November 2026 — Poisson Distribution
 
@@ -651,3 +652,37 @@ P(X = 2) = (e^(-3) × 3²) / 2!
 = 0.2240
 
 Answer: 22.40%
+=======
+Got it, maapla\! ✅ Your Step 198 formula sheet is a good reference.
+
+For Step 199 – Independence, add the matching entry:
+
+## Step 199 – Independence
+
+### Three Rules
+
+1. Independence: P(A and B) = P(A) × P(B)
+2. Mutual independence: Every pair and the complete group must be independent.
+3. Conditional independence: P(A and B | C) = P(A | C) × P(B | C)
+
+### Symbols
+
+- P(A and B) = Probability both A and B happen.
+- ∩ = Both events happen.
+- ⟺ = If and only if.
+- | C = Given that C happened.
+- Pairwise = Every pair passes the test.
+- Mutual = Every pair and the whole group pass the test.
+
+### Tiny Worked Example
+
+Rain = 30%
+
+Battery failure = 40%
+
+Both = 12%
+
+P(Rain) × P(Battery) = 0.30 × 0.40 = 0.12
+
+Answer: Independent, because both values are equal.
+>>>>>>> bd5550a (Step 201: Continuous Distributions)
