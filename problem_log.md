@@ -86,3 +86,8 @@
 | Date | Problem | Pattern | Time | Rung | What I learned |
 |---|---|---|---|---|---|
 | 2026-11-28 | Container With Most Water (LC 11) | Two Pointers | 29 min | 0 – No hints | Move the shorter wall because the water level is limited by it. Two pointers reduce brute force O(n²) to O(n) time and O(1) space. |
+
+Date	Problem	Pattern	Time	Rung	What I learned
+8 Dec 2026	Max Consecutive Ones III	Sliding Window	23 min	0	Use Sliding Window to find the longest valid subarray by expanding the right pointer and shrinking the left when zeros exceed k.
+
+
