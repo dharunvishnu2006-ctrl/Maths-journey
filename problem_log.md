@@ -90,4 +90,6 @@
 Date	Problem	Pattern	Time	Rung	What I learned
 8 Dec 2026	Max Consecutive Ones III	Sliding Window	23 min	0	Use Sliding Window to find the longest valid subarray by expanding the right pointer and shrinking the left when zeros exceed k.
 
-
+| Date | Problem | Pattern | Time | Rung | What I learned |
+|---|---|---|---|---|---|
+| 8 Dec 2026 | Asteroid Collision | Stack | 25 min | 1 | Learned that only `→ ←` causes collisions, and a stack with a while loop handles repeated collisions efficiently. |
