@@ -683,3 +683,47 @@ P(X ≤ x) = 1 − e^(−4 × 0.25)
 = 0.6321
 
 Answer: 63.21%.
+
+Step 202: Z-score and Empirical Rule
+Z-score formula
+
+A z-score tells how many standard deviations a value is away from the mean.
+
+𝑧
+=
+𝑥
+−
+𝜇
+𝜎
+Symbols
+z: Standard score.
+x: Individual data value.
+μ: Mean (average).
+σ: Standard deviation.
+68-95-99.7 Rule
+
+For data that follows an approximately normal, bell-shaped distribution:
+
+68% lies within 1 standard deviation of the mean.
+95% lies within 2 standard deviations.
+99.7% lies within 3 standard deviations.
+
+When to trust it: When the distribution is approximately normal, symmetric and bell-shaped. Don't blindly apply it to skewed data or distributions with strong outliers.
+
+Small worked example
+
+Suppose:
+
+Mean = 50
+Standard deviation = 5
+Student's mark = 60
+𝑧
+=
+60
+−
+50
+5
+=
+2
+
+The mark is 2 standard deviations above the mean.
