@@ -651,3 +651,35 @@ P(X = 2) = (e^(-3) × 3²) / 2!
 = 0.2240
 
 Answer: 22.40%
+
+## Tuesday, 8 December 2026 — Exponential Distribution
+
+### Exponential CDF
+
+P(X ≤ x) = 1 − e^(−λx)
+
+### Symbols
+
+- P(X ≤ x): Probability that an event happens within time x.
+- X: Waiting time until the next event.
+- x: Maximum waiting time.
+- λ (lambda): Average number of events per unit of time.
+- e: Euler's number (approximately 2.71828).
+
+### Worked Example
+
+A machine produces an average of 4 items per hour.
+
+What is the probability that the next item arrives within 15 minutes?
+
+λ = 4, x = 15/60 = 0.25 hour
+
+P(X ≤ x) = 1 − e^(−4 × 0.25)
+
+= 1 − e^(−1)
+
+= 1 − 0.367879
+
+= 0.6321
+
+Answer: 63.21%.
