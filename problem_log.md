@@ -93,3 +93,7 @@ Date	Problem	Pattern	Time	Rung	What I learned
 | Date | Problem | Pattern | Time | Rung | What I learned |
 |---|---|---|---|---|---|
 | 8 Dec 2026 | Asteroid Collision | Stack | 25 min | 1 | Learned that only `→ ←` causes collisions, and a stack with a while loop handles repeated collisions efficiently. |
+
+| Date | Problem | Pattern | Time | Rung | What I learned |
+|---|---|---|---|---|---|
+| 9 Dec 2026 | Koko Eating Bananas | Binary search | 35 min | 0 | Binary search finds the minimum valid speed; use ceiling division to calculate hours per pile. |
