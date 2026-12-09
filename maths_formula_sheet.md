@@ -727,3 +727,62 @@ Student's mark = 60
 2
 
 The mark is 2 standard deviations above the mean.
+
+Step 203: Expected Value and Variance
+1. Expected Value
+
+E[X] = Sum of (value × probability)
+
+The long-run average of a random variable.
+
+2. Variance
+
+Var[X] = E[(X − mean)²]
+
+Shortcut:
+
+Var[X] = E[X²] − (E[X])²
+
+3. Symbols
+X = random variable
+x = possible value
+P(X = x) = probability of that value
+E[X] = expected value
+μ = mean
+Var[X] = variance
+σ = standard deviation
+Σ = sum of all outcomes
+a, b = constants
+X, Y = random variables
+4. Rules
+E[aX + b] = aE[X] + b (always)
+Var[aX + b] = a² × Var[X] (always)
+E[X + Y] = E[X] + E[Y] (always)
+Var[X + Y] = Var[X] + Var[Y] (only if independent)
+5. Worked Example
+
+Suppose X has two possible outcomes:
+
+Value	Probability
+0	0.5
+10	0.5
+
+Expected value:
+
+E[X] = 0 × 0.5 + 10 × 0.5 = 5
+
+Variance:
+
+E[X²] = 0² × 0.5 + 10² × 0.5 = 50
+
+Var[X] = 50 − 5² = 25
+
+Standard deviation:
+
+σ = √25 = 5
+
+Remember:
+
+Expected value = long-run average.
+Variance = spread around the average.
+Standard deviation = square root of variance.
