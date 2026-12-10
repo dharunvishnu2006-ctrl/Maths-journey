@@ -786,3 +786,51 @@ Remember:
 Expected value = long-run average.
 Variance = spread around the average.
 Standard deviation = square root of variance.
+
+### Step 204 – Covariance and Correlation
+
+1. Covariance formula
+
+`Cov(X, Y) = average[(X - mean X)(Y - mean Y)]`
+
+2. Pearson correlation
+
+`r = Cov(X, Y) / (SD(X) × SD(Y))`
+
+Symbols
+
+- X, Y: Two variables.
+- mean X, mean Y: Their averages.
+- SD: Standard deviation.
+- Cov: How two variables move together.
+- r: Strength and direction of linear relationship.
+- n: Number of observations.
+
+3. Spearman correlation
+
+Spearman calculates Pearson correlation using ranks instead of original values.
+
+When to use
+
+- Covariance: Check whether variables move together.
+- Pearson: Measure linear relationship strength.
+- Spearman: Use for ranked data, outliers or monotonic relationships.
+
+4. Two important traps
+
+- Changing units changes covariance but not Pearson's r (for positive scaling).
+- r = 0 does not mean independence; it only means no linear correlation.
+
+5. Tiny worked example
+
+X = \[1, 2, 3\]
+
+Y = \[2, 4, 6\]
+
+- Mean X = 2
+- Mean Y = 4
+- Cov(X,Y) = 4/3
+- Pearson r = 1
+- Spearman ρ = 1
+
+Conclusion: Both variables have a perfect positive linear relationship.
