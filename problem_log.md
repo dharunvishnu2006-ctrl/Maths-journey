@@ -97,3 +97,7 @@ Date	Problem	Pattern	Time	Rung	What I learned
 | Date | Problem | Pattern | Time | Rung | What I learned |
 |---|---|---|---|---|---|
 | 9 Dec 2026 | Koko Eating Bananas | Binary search | 35 min | 0 | Binary search finds the minimum valid speed; use ceiling division to calculate hours per pile. |
+
+| Date | Problem | Pattern | Time | Rung | What I learned |
+|---|---|---|---|---|---|
+| 10 Dec 2026 | Remove Nth Node From End | Linked list (two pointers) | 26 min | 0 | Learned dummy nodes and fast/slow pointers for one-pass deletion, including head removal and empty-list edge cases. |
