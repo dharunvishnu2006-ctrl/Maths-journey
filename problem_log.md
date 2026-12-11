@@ -101,3 +101,7 @@ Date	Problem	Pattern	Time	Rung	What I learned
 | Date | Problem | Pattern | Time | Rung | What I learned |
 |---|---|---|---|---|---|
 | 10 Dec 2026 | Remove Nth Node From End | Linked list (two pointers) | 26 min | 0 | Learned dummy nodes and fast/slow pointers for one-pass deletion, including head removal and empty-list edge cases. |
+
+| Date | Problem | Pattern | Time | Rung | What I learned |
+|---|---|---|---|---|---|
+11 Dec 2026 | Validate BST (LeetCode 98) | Trees (DFS with bounds) | 35 min | 0 | Every node must satisfy its ancestor's min/max bounds, not just its parent's value. Used recursion to validate BSTs and handle duplicates.
