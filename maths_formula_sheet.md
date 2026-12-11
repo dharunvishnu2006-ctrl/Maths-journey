@@ -834,3 +834,55 @@ Y = \[2, 4, 6\]
 - Spearman ρ = 1
 
 Conclusion: Both variables have a perfect positive linear relationship.
+
+### Step 205 – Hypothesis Testing
+
+1. Hypotheses
+
+- H₀: No significant difference or effect.
+- H₁: A significant difference or effect exists.
+
+2. Z-test
+
+- Standard Error = σ / √n
+- Z-score = (x̄ − μ) / SE
+- Two-sided p-value = 2 × P(Z ≥ |z|)
+
+3. Decision rule
+
+- If p < α: Reject H₀.
+- If p ≥ α: Fail to reject H₀.
+- α is usually 0.05 and must be chosen before testing.
+
+4. Errors
+
+- Type I: Rejecting a true H₀ (false alarm).
+- Type II: Failing to reject a false H₀ (miss).
+
+Key lessons:
+
+- A p-value is the probability of results this extreme or more extreme, assuming H₀ is true.
+- Correlation or association does not prove causation.
+- Lowering α reduces Type I errors but generally increases Type II errors.
+- Statistical significance does not necessarily mean practical importance.
+
+1. Chi-squared formula
+
+χ² = Σ (O − E)² / E
+
+- O = Observed frequency.
+- E = Expected frequency.
+
+2. P-value trap
+
+A p-value is not the probability that H₀ is true.
+
+3. Tiny worked example
+
+Observed = 12, Expected = 10.
+
+χ² = (12 − 10)² / 10
+
+χ² = 4/10 = 0.4.
+
+Conclusion: The observed count differs from the expected count by 2.
