@@ -105,3 +105,16 @@ Date	Problem	Pattern	Time	Rung	What I learned
 | Date | Problem | Pattern | Time | Rung | What I learned |
 |---|---|---|---|---|---|
 11 Dec 2026 | Validate BST (LeetCode 98) | Trees (DFS with bounds) | 35 min | 0 | Every node must satisfy its ancestor's min/max bounds, not just its parent's value. Used recursion to validate BSTs and handle duplicates.
+
+| Date | Problem | Pattern | Time | Rung | What I learned |
+15-12-2026
+
+Number of Provinces (LC 547)
+
+DFS / Graph Traversal
+
+~25 min
+
+Medium
+
+Each unvisited city starts a new province. Recursive DFS can hit Python's recursion limit for large inputs.
