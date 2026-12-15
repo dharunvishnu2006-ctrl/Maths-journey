@@ -886,3 +886,39 @@ Observed = 12, Expected = 10.
 χ² = 4/10 = 0.4.
 
 Conclusion: The observed count differs from the expected count by 2.
+
+### Step 206 – Confidence Intervals
+
+1. t-based CI formula
+
+Confidence Interval = Mean ± (t* × SE)
+
+- Mean = Sample average
+- t* = Critical t-value
+- SE = Standard error
+- s = Sample standard deviation
+- n = Sample size
+- SE = s ÷ √n
+- Degrees of freedom = n − 1
+
+2. Bootstrap CI
+
+1. Randomly resample data with replacement.
+2. Calculate the mean for each sample.
+3. Repeat 10,000 times.
+4. Use the 2.5th and 97.5th percentiles for a 95% CI.
+
+3. What 95% means
+
+About 95% of intervals from repeated sampling would contain the true population mean. It does not mean there's a 95% probability that this particular interval contains the mean.
+
+4. Worked example
+
+- Mean = 50
+- SE = 2
+- t* = 2
+- Margin of error = 2 × 2 = 4
+- Lower limit = 50 − 4 = 46
+- Upper limit = 50 + 4 = 54
+
+Answer: 46 to 54.
