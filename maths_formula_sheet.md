@@ -922,3 +922,43 @@ About 95% of intervals from repeated sampling would contain the true population 
 - Upper limit = 50 + 4 = 54
 
 Answer: 46 to 54.
+
+## Step 207 – A/B Testing
+
+### Sample-size formula
+
+d = MDE / sigma
+
+n = 2 * (z_alpha + z_beta)^2 / d^2
+
+Symbols:
+- MDE = Minimum Detectable Effect
+- sigma = Standard deviation
+- alpha = False-positive risk (0.05)
+- power = Probability of detecting a real effect (0.80)
+- z_alpha = Critical z-value
+- z_beta = Z-value for statistical power
+
+### Three rules of an honest A/B test
+
+1. Randomly assign control and treatment groups.
+2. Fix sample size beforehand using power analysis.
+3. Check p-value once at the planned end. Never stop early.
+
+### Worked example
+
+MDE = 10
+sigma = 50
+alpha = 0.05
+power = 0.80
+
+d = 10 / 50 = 0.2
+
+z_alpha = 1.96
+z_beta = 0.84
+
+n = 2 * (1.96 + 0.84)^2 / 0.2^2
+n = 392
+
+Round up: 392 customers per group.
+Total = 784 customers.
