@@ -962,3 +962,30 @@ n = 392
 
 Round up: 392 customers per group.
 Total = 784 customers.
+
+## Step 208 – Central Limit Theorem (CLT)
+
+**Formula:**
+
+X̄ ~ N(μ, σ²/n)
+
+- X̄ = Sample mean
+- μ = Population mean
+- σ² = Population variance
+- n = Sample size
+- σ²/n = Variance of sample means
+- σ/√n = Standard error
+
+**Limitation:** CLT does not make individual data normal or guarantee perfect normality at n = 30.
+
+**Worked example:**
+
+Given μ = 50, σ = 20, n = 25.
+
+SD of averages = 20/√25 = 4
+
+Suppose batch average = 62.
+
+z = (62 − 50)/4 = 3
+
+The batch is a 3-SD anomaly.
