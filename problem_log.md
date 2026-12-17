@@ -122,3 +122,7 @@ Each unvisited city starts a new province. Recursive DFS can hit Python's recurs
 | Date | Problem | Pattern | Time | Rung | What I learned |
 |---|---|---|---|---|---|
 | 2026-12-16 | K Closest Points to Origin (LeetCode 973) | Heap / Priority Queue | 33 min | 0 | Squared distance avoids square roots. A max-heap of size k gives O(n log k) time and O(k) space. |
+
+| Date | Problem | Pattern | Time | Rung | What I learned |
+|---|---|---|---|---|---|
+| 2026-12-17 | Boats to Save People (LeetCode 881) | Greedy + Two Pointers | Not recorded | Rung 1 – Guided | Sort weights; pair the heaviest with the lightest when they fit. `people.sort()` modifies the original list. |
