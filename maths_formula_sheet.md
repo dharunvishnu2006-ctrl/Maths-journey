@@ -989,3 +989,30 @@ Suppose batch average = 62.
 z = (62 − 50)/4 = 3
 
 The batch is a 3-SD anomaly.
+
+### Step 210 — Bayesian Thinking
+Formula:
+
+Posterior = (Likelihood × Prior) ÷ Evidence
+
+Symbols:
+
+Prior: Belief before new evidence.
+
+Likelihood: Probability of evidence given a hypothesis.
+
+Evidence: Total probability of observing the evidence.
+
+Posterior: Updated belief after evidence.
+
+Worked example:
+
+Prior = 0.5
+
+Likelihood = 0.8
+
+Evidence = 0.55
+
+Posterior = (0.8 × 0.5) ÷ 0.55
+
+Answer = 0.7273 (72.73%)
