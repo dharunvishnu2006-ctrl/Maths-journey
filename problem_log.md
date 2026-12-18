@@ -126,3 +126,6 @@ Each unvisited city starts a new province. Recursive DFS can hit Python's recurs
 | Date | Problem | Pattern | Time | Rung | What I learned |
 |---|---|---|---|---|---|
 | 2026-12-17 | Boats to Save People (LeetCode 881) | Greedy + Two Pointers | 29 | Rung 1 – Guided | Sort weights; pair the heaviest with the lightest when they fit. `people.sort()` modifies the original list. |
+
+Date | Problem | Pattern | Time | Rung | What I learned
+2026-12-18 | Coin Change (322) | Dynamic Programming | 19 min | 0 | DP finds the minimum coins; greedy can miss the optimal answer.
