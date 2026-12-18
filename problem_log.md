@@ -129,3 +129,28 @@ Each unvisited city starts a new province. Recursive DFS can hit Python's recurs
 
 Date | Problem | Pattern | Time | Rung | What I learned
 2026-12-18 | Coin Change (322) | Dynamic Programming | 19 min | 0 | DP finds the minimum coins; greedy can miss the optimal answer.
+
+
+Date
+
+Problem
+
+Pattern
+
+Time
+
+Rung
+
+What I learned
+
+2026-12-18
+
+Longest Consecutive Sequence (LC 128)
+
+Arrays & Hashing
+
+20 min
+
+0
+
+Using a set and checking sequence starts achieves O(n) time without sorting.
