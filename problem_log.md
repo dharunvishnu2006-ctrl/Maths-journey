@@ -154,3 +154,7 @@ Arrays & Hashing
 0
 
 Using a set and checking sequence starts achieves O(n) time without sorting.
+
+| Date | Problem | Pattern | Time | Rung | What I learned |
+|---|---|---|---|---|---|
+| 2026-12-22 | Container With Most Water | Two Pointers | 30 min | 0 | Moving the shorter wall safely reduces unnecessary pair checks. |
