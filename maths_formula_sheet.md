@@ -1016,3 +1016,30 @@ Evidence = 0.55
 Posterior = (0.8 × 0.5) ÷ 0.55
 
 Answer = 0.7273 (72.73%)
+
+## Bayes' Theorem
+
+Formula:
+
+P(D|+) = [P(+|D) × P(D)] / P(+)
+
+Symbols:
+- P(D|+): Probability of disease after a positive test.
+- P(D): Prior probability of disease.
+- P(+|D): Sensitivity.
+- P(+): Total probability of a positive result.
+- P(not D): Probability of no disease.
+- P(+|not D): False positive rate.
+
+Example:
+Prior = 0.10
+Sensitivity = 0.80
+Specificity = 0.90
+
+True positive = 0.80 × 0.10 = 0.08
+False positive = 0.10 × 0.90 = 0.09
+
+Posterior = 0.08 / (0.08 + 0.09)
+          = 0.4706
+
+Answer = 47.06%
